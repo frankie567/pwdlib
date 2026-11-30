@@ -1,0 +1,19 @@
+.github/workflows/build.yml
+  s_c02b6f7f0459db::t_a65b4aeb36b016 92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "98653c889e3795645f90010b9f0e47dc70fb814a",
+  "prompts": {},
+  "sessions": {
+    "s_c02b6f7f0459db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d02-9cd9-7943-860d-0188a188146e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "François Voron <me@fvoron.com>"
+    }
+  }
+}
