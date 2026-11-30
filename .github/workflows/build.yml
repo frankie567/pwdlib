@@ -89,7 +89,7 @@ jobs:
                   path: dist/
                   if-no-files-found: error
             - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
-              if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+              if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login != 'dependabot[bot]')
               with:
                   flags: python-${{ matrix.python_version }}
                   token: ${{ secrets.CODECOV_TOKEN }}
